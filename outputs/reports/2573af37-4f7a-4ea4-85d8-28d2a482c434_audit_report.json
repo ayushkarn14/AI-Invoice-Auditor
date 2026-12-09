@@ -1,0 +1,190 @@
+{
+  "report_version": "1.0",
+  "generated_at": "2026-11-25T16:33:53.692171+00:00",
+  "document_id": "2573af37-4f7a-4ea4-85d8-28d2a482c434",
+  "filename": "Actual_invoice.pdf",
+  "validation_status": "manual_review",
+  "recommendation": "manual_review",
+  "audit_score": 63.64,
+  "invoice": {
+    "document_id": "2573af37-4f7a-4ea4-85d8-28d2a482c434",
+    "filename": "Actual_invoice.pdf",
+    "invoice_number": "C24TAA0XXX3406",
+    "vendor_name": "BLUE LOGISTIC VIETNAM",
+    "po_number": null,
+    "invoice_date": "2024-12-03",
+    "currency": "USD",
+    "total_amount": "134462512.0",
+    "line_items": [
+      {
+        "line_number": 1,
+        "item_code": "C",
+        "description": "Sea freight charges, including all surcharges",
+        "quantity": 1,
+        "unit_price": 5000.0,
+        "line_total": 127495000.0
+      },
+      {
+        "line_number": 2,
+        "item_code": "C",
+        "description": "Handling charges at loading point F1",
+        "quantity": 1,
+        "unit_price": 6050000.0,
+        "line_total": 6050000.0
+      },
+      {
+        "line_number": 3,
+        "item_code": "C",
+        "description": "Ship and port security fees",
+        "quantity": 1,
+        "unit_price": 14.0,
+        "line_total": 356986.0
+      },
+      {
+        "line_number": 4,
+        "item_code": "C",
+        "description": "Documentation fees F1",
+        "quantity": 1,
+        "unit_price": 230000.0,
+        "line_total": 230000.0
+      },
+      {
+        "line_number": 5,
+        "item_code": "F1",
+        "description": "Freight tax",
+        "quantity": null,
+        "unit_price": 6280000.0,
+        "line_total": 330526.0
+      }
+    ]
+  },
+  "validation": {
+    "data_validation_passed": false,
+    "business_validation_passed": false,
+    "required_fields_valid": true,
+    "date_valid": true,
+    "currency_valid": true,
+    "total_valid": true,
+    "line_totals_valid": false,
+    "vendor_match": false,
+    "po_match": false,
+    "currency_match": false,
+    "sku_match": true,
+    "quantity_match": true,
+    "unit_price_match": true
+  },
+  "validation_errors": [
+    "Line item 1: line total does not equal quantity multiplied by unit price.",
+    "Line item 3: line total does not equal quantity multiplied by unit price.",
+    "Vendor 'BLUE LOGISTIC VIETNAM' was not found in ERP.",
+    "PO number is missing; purchase-order validation cannot be completed."
+  ],
+  "validation_warnings": [
+    "Currency comparison skipped because the ERP vendor record is unavailable."
+  ],
+  "discrepancies": [
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 1: line total does not equal quantity multiplied by unit price.",
+      "details": {
+        "line": 1,
+        "actual": "127495000.0",
+        "expected": "5000.0",
+        "deviation": "127490000.0"
+      },
+      "status": "open"
+    },
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 3: line total does not equal quantity multiplied by unit price.",
+      "details": {
+        "line": 3,
+        "actual": "356986.0",
+        "expected": "14.0",
+        "deviation": "356972.0"
+      },
+      "status": "open"
+    },
+    {
+      "type": "vendor_not_found",
+      "severity": "high",
+      "message": "Vendor 'BLUE LOGISTIC VIETNAM' was not found in ERP.",
+      "details": {},
+      "status": "open"
+    },
+    {
+      "type": "purchase_order_missing",
+      "severity": "high",
+      "message": "PO number is missing; purchase-order validation cannot be completed.",
+      "details": {},
+      "status": "open"
+    }
+  ],
+  "unresolved_discrepancies": [
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 1: line total does not equal quantity multiplied by unit price.",
+      "details": {
+        "line": 1,
+        "actual": "127495000.0",
+        "expected": "5000.0",
+        "deviation": "127490000.0"
+      },
+      "status": "open"
+    },
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 3: line total does not equal quantity multiplied by unit price.",
+      "details": {
+        "line": 3,
+        "actual": "356986.0",
+        "expected": "14.0",
+        "deviation": "356972.0"
+      },
+      "status": "open"
+    },
+    {
+      "type": "vendor_not_found",
+      "severity": "high",
+      "message": "Vendor 'BLUE LOGISTIC VIETNAM' was not found in ERP.",
+      "details": {},
+      "status": "open"
+    },
+    {
+      "type": "purchase_order_missing",
+      "severity": "high",
+      "message": "PO number is missing; purchase-order validation cannot be completed.",
+      "details": {},
+      "status": "open"
+    }
+  ],
+  "erp": {
+    "vendor": {},
+    "purchase_order": {},
+    "missing_records": [
+      {
+        "record_type": "vendor",
+        "name": "BLUE LOGISTIC VIETNAM",
+        "message": "Vendor 'BLUE LOGISTIC VIETNAM' was not found in ERP."
+      }
+    ],
+    "lookup_failed": false
+  },
+  "extraction": {
+    "method": "native",
+    "status": "success",
+    "language": "vi",
+    "language_confidence": 0.4285700038085405,
+    "translation_status": "success",
+    "translation_confidence": 0.95
+  },
+  "human_review": {
+    "required": true,
+    "decision": null,
+    "feedback": []
+  }
+}

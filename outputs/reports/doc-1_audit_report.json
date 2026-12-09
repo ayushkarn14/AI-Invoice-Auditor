@@ -1,0 +1,107 @@
+{
+  "report_version": "1.0",
+  "generated_at": "2026-11-25T18:11:32.861063+00:00",
+  "document_id": "doc-1",
+  "filename": "invoice.pdf",
+  "validation_status": "manual_review",
+  "recommendation": "manual_review",
+  "audit_score": 100.0,
+  "invoice": {
+    "document_id": "doc-1",
+    "filename": "invoice.pdf",
+    "invoice_number": "INV-001",
+    "vendor_name": "Acme Ltd",
+    "po_number": "PO-001",
+    "invoice_date": null,
+    "currency": "USD",
+    "total_amount": "100.00",
+    "line_items": [
+      {
+        "sku": "SKU-1",
+        "quantity": 1,
+        "unit_price": 100,
+        "line_total": 100
+      }
+    ]
+  },
+  "validation": {
+    "data_validation_passed": false,
+    "business_validation_passed": true,
+    "required_fields_valid": true,
+    "date_valid": true,
+    "currency_valid": true,
+    "total_valid": true,
+    "line_totals_valid": true,
+    "vendor_match": true,
+    "po_match": true,
+    "currency_match": true,
+    "sku_match": true,
+    "quantity_match": true,
+    "unit_price_match": true
+  },
+  "validation_errors": [],
+  "validation_warnings": [],
+  "discrepancies": [
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 1: line total mismatch.",
+      "details": {
+        "actual": "99.00",
+        "expected": "100.00"
+      },
+      "status": "open"
+    },
+    {
+      "type": "vendor_not_found",
+      "severity": "high",
+      "message": "Vendor was not found in ERP.",
+      "details": {
+        "actual": "BLUE LOGISTIC VIETNAM",
+        "expected": "Matching ERP vendor record"
+      },
+      "status": "open"
+    }
+  ],
+  "unresolved_discrepancies": [
+    {
+      "type": "line_total_mismatch",
+      "severity": "high",
+      "message": "Line item 1: line total mismatch.",
+      "details": {
+        "actual": "99.00",
+        "expected": "100.00"
+      },
+      "status": "open"
+    },
+    {
+      "type": "vendor_not_found",
+      "severity": "high",
+      "message": "Vendor was not found in ERP.",
+      "details": {
+        "actual": "BLUE LOGISTIC VIETNAM",
+        "expected": "Matching ERP vendor record"
+      },
+      "status": "open"
+    }
+  ],
+  "erp": {
+    "vendor": {},
+    "purchase_order": {},
+    "missing_records": [],
+    "lookup_failed": false
+  },
+  "extraction": {
+    "method": null,
+    "status": null,
+    "language": null,
+    "language_confidence": null,
+    "translation_status": null,
+    "translation_confidence": null
+  },
+  "human_review": {
+    "required": true,
+    "decision": null,
+    "feedback": []
+  }
+}
